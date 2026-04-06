@@ -35,7 +35,7 @@ A powerful, user-friendly desktop application for automatically generating perso
 
 1. **Clone or download the project files**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/pugazh342/Bulk-Certificate-Maker.git
    cd certificate-generator
    ```
 
